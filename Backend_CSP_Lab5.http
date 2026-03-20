@@ -1,0 +1,6 @@
+@Backend_CSP_Lab5_HostAddress = https://localhost:5001
+
+GET {{Backend_CSP_Lab5_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
